@@ -1,0 +1,1 @@
+This project implements a vibration-based fault diagnosis system for rotating machinery using Fast Fourier Transform (FFT) and Machine Learning (ML) techniques. The goal is to detect mechanical faults such as imbalance, misalignment, and bearing defects through vibration signal analysis.
